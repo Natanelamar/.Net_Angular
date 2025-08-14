@@ -22,7 +22,7 @@ namespace LoginAPI.Middleware
             var path = context.Request.Path;
             var startTime = Stopwatch.GetTimestamp();
 
-            await _next(context); // Continue to controller
+            await _next(context);
 
             var elapsedMs = (Stopwatch.GetTimestamp() - startTime) * 1000.0 / Stopwatch.Frequency;
             var statusCode = context.Response.StatusCode;

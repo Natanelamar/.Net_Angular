@@ -1,0 +1,80 @@
+<div class="container">
+    <form #orderForm="ngForm" (ngSubmit)="onSubmit(orderForm)">
+        <h2>New Order</h2>
+        
+        <div class="form-field">
+            <label for="siteId">Site ID (Auto-selected)</label>
+            <input 
+                type="number" 
+                id="siteId" 
+                name="siteId" 
+                [(ngModel)]="siteId" 
+                required 
+                min="1"
+                readonly
+                disabled
+                #siteIdField="ngModel"
+                class="readonly-field"
+            >
+            <small class="field-help">This order will be created for the selected site</small>
+        </div>
+
+        <div class="form-field">
+            <label for="material">Material</label>
+            <input 
+                type="text" 
+                id="material" 
+                name="material" 
+                [(ngModel)]="material" 
+                required 
+                minlength="2"
+                #materialField="ngModel"
+                placeholder="Enter material name"
+            >
+            <div class="error-message" *ngIf="materialField.invalid && materialField.touched">
+                <span *ngIf="materialField.errors?.['required']">Material is required</span>
+                <span *ngIf="materialField.errors?.['minlength']">Material must be at least 2 characters</span>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="quantity">Quantity</label>
+            <input 
+                type="number" 
+                id="quantity" 
+                name="quantity" 
+                [(ngModel)]="quantity" 
+                required 
+                min="1"
+                #quantityField="ngModel"
+                placeholder="Enter quantity"
+            >
+            <div class="error-message" *ngIf="quantityField.invalid && quantityField.touched">
+                <span *ngIf="quantityField.errors?.['required']">Quantity is required</span>
+                <span *ngIf="quantityField.errors?.['min']">Quantity must be greater than 0</span>
+            </div>
+        </div>
+
+        <div class="form-field">
+            <label for="date">Date</label>
+            <input 
+                type="date" 
+                id="date" 
+                name="date" 
+                [(ngModel)]="date" 
+                required 
+                #dateField="ngModel"
+            >
+            <div class="error-message" *ngIf="dateField.invalid && dateField.touched">
+                <span *ngIf="dateField.errors?.['required']">Date is required</span>
+            </div>
+        </div>
+
+        <button 
+            type="submit" 
+            [disabled]="orderForm.invalid"
+        >
+            Create Order
+        </button>
+    </form>
+</div>

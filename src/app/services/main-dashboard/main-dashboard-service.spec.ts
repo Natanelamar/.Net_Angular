@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 
-import { MainDashboardService } from './main-dashboard-service';
+import { MainDashboardService } from '../main-dashboard/main-dashboard-service';
 
 describe('MainDashboardService', () => {
   let service: MainDashboardService;

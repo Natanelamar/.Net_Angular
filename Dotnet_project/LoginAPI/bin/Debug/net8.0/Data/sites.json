@@ -1,18 +1,18 @@
 [
     {
-      "id": 1,
-      "name": "Site A - Tel Aviv",
-      "managerEmail": "david@site.com"
+      "Id": 1,
+      "Name": "Site A - Tel Aviv",
+      "ManagerEmail": "david@site.com"
     },
     {
-      "id": 2,
-      "name": "Site B - Jerusalem",
-      "managerEmail": "david@site.com"
+      "Id": 2,
+      "Name": "Site B - Jerusalem",
+      "ManagerEmail": "david@site.com"
     },
     {
-      "id": 3,
-      "name": "Site C - Haifa",
-      "managerEmail": "maya@site.com"
+      "Id": 3,
+      "Name": "Site C - Haifa",
+      "ManagerEmail": "maya@site.com"
     }
   ]
   

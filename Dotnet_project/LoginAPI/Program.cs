@@ -16,7 +16,7 @@ builder.Services.AddCors(options =>
 builder.Services.AddControllers()
     .AddJsonOptions(options =>
     {
-        options.JsonSerializerOptions.PropertyNamingPolicy = null; // Preserve original property names
+        options.JsonSerializerOptions.PropertyNamingPolicy = null; 
     });
 
 builder.Services.AddEndpointsApiExplorer();
@@ -24,17 +24,15 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-app.UseCors("AllowAngularApp");
-
-app.UseMiddleware<LoginAPI.Middleware.RequestLoggingMiddleware>();
-
-
-
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
 }
+
+app.UseCors("AllowAngularApp");
+
+app.UseMiddleware<LoginAPI.Middleware.RequestLoggingMiddleware>();
 
 app.UseHttpsRedirection();
 

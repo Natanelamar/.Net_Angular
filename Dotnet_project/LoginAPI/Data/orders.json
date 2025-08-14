@@ -1,24 +1,30 @@
 [
-    {
-      "Id": 101,
-      "SiteId": 1,
-      "Material": "Cement",
-      "Quantity": 50,
-      "Date": "2025-08-13"
-    },
-    {
-      "Id": 102,
-      "SiteId": 2,
-      "Material": "Bricks",
-      "Quantity": 300,
-      "Date": "2025-08-12"
-    },
-    {
-      "Id": 103,
-      "SiteId": 3,
-      "Material": "Steel",
-      "Quantity": 120,
-      "Date": "2025-08-10"
-    }
-  ]
-  
+  {
+    "Id": 101,
+    "SiteId": 1,
+    "Material": "Cement",
+    "Quantity": 50,
+    "Date": "2025-08-13"
+  },
+  {
+    "Id": 102,
+    "SiteId": 2,
+    "Material": "Bricks",
+    "Quantity": 300,
+    "Date": "2025-08-12"
+  },
+  {
+    "Id": 103,
+    "SiteId": 3,
+    "Material": "Steel",
+    "Quantity": 120,
+    "Date": "2025-08-10"
+  },
+  {
+    "Id": 104,
+    "SiteId": 1,
+    "Material": "fdsfsadfsd",
+    "Quantity": 4,
+    "Date": "2025-08-14"
+  }
+]
