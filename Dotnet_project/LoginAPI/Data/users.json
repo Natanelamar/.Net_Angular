@@ -1,0 +1,18 @@
+[
+    {
+      "Username": "Yossi",
+      "Email": "yossi@builder.com",
+      "Role": "main-manager"
+    },
+    {
+      "Username": "David",
+      "Email": "david@site.com",
+      "Role": "sub-manager"
+    },
+    {
+      "Username": "Maya",
+      "Email": "maya@site.com",
+      "Role": "sub-manager"
+    }
+  ]
+  
